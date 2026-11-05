@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://t.me/sultonzoda_abdulloh"><img src="https://img.shields.io/badge/Telegram-0ea5e9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="mailto:sultonzoda2011@gmail.com"><img src="https://img.shields.io/badge/Email-1e293b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/abdullo-sultonzoda-75a4ab3a2/"><img src="https://img.shields.io/badge/LinkedIn-1e293b?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+   <a href="https://www.instagram.com/sultonzoda_dev"><img src="https://img.shields.io/badge/Instagram-F58529?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 <p align="center">
@@ -168,7 +168,7 @@ My recent work is business software: a CRM for markets and shops, a platform for
 <p align="center">
 <a href="https://t.me/sultonzoda_abdulloh"><img src="https://img.shields.io/badge/Telegram-0ea5e9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="mailto:sultonzoda2011@gmail.com"><img src="https://img.shields.io/badge/Email-1e293b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.instagram.com/sultonzoda_dev/"><img src="https://img.shields.io/badge/Instagram-0ea5e9?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.instagram.com/sultonzoda_dev"><img src="https://img.shields.io/badge/Instagram-F58529?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 </p>
 
