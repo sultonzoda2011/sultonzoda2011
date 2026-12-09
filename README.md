@@ -36,14 +36,15 @@ CRM for education centers, courses and private schools in Tajikistan. It runs th
 
 ### TradeCRM &nbsp;<sub>full-stack</sub>
 
-CRM for markets and shops: sales, customer debts, inventory, transactions and analytics in one system.
+CRM for markets and shops: sales, customer debts, products, transactions and analytics in one system.
 
-- Role-based access, partial payments and refunds, debt tracking.
+- Role-based access, partial payments and refunds, debt tracking and analytics dashboards.
 - Android app built from the same codebase with Capacitor.
+- REST API with JWT auth, Swagger docs, rate limiting and security headers.
 
-`React` `NestJS` `PostgreSQL` `Capacitor`
+`React Router` `TypeScript` `TanStack Query` `NestJS` `Prisma` `PostgreSQL` `Capacitor`
 
-[Frontend](https://github.com/sultonzoda2011/trade-crm-frontend) &nbsp;·&nbsp; [Backend](https://github.com/sultonzoda2011/trade-crm-backend)
+[Live app](https://crm-trade.vercel.app) &nbsp;·&nbsp; source code is private
 
 ### SkillCheck &nbsp;<sub>AI · team project</sub>
 
@@ -58,11 +59,12 @@ AI-powered skill assessment for developers: the Gemini API generates a new set o
 
 ### ClassView &nbsp;<sub>full-stack</sub>
 
-Platform for education centers to manage centers, classrooms, staff and parents.
+Platform for education centers: parents watch a live stream from their child's classroom camera, while center admins manage centers, classrooms and parents.
 
-- Role-based access, multilingual interface and HLS video streaming.
+- Live HLS video in the browser; roles are checked against the database on every request.
+- Email one-time codes for password reset; interface and validation messages in English, Russian and Tajik.
 
-`React` `TypeScript` `NestJS` `Prisma` `PostgreSQL`
+`React` `TypeScript` `RTK Query` `hls.js` `NestJS` `Prisma` `PostgreSQL` `Docker`
 
 [Frontend](https://github.com/sultonzoda2011/classview) &nbsp;·&nbsp; [Backend](https://github.com/sultonzoda2011/classview-backend)
 
